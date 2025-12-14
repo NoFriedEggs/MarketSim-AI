@@ -1,0 +1,5 @@
+{
+  "name": "MarketSim AI",
+  "description": "一个由 AI 驱动的实时股市模拟系统，展示巨鲸、机构和散户的博弈。通过实时蜡烛图可视化市场操纵、自动化策略和价格影响。",
+  "requestFramePermissions": []
+}
